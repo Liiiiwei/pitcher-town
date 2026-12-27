@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
-2:I[61109,["/pitcher-town/_next/static/chunks/0i0lqfana3y8v.js","/pitcher-town/_next/static/chunks/0jmshallnn713.js","/pitcher-town/_next/static/chunks/0~thl62560uz1.js"],"ClientPageRoot"]
-3:I[84755,["/pitcher-town/_next/static/chunks/0i0lqfana3y8v.js","/pitcher-town/_next/static/chunks/0jmshallnn713.js","/pitcher-town/_next/static/chunks/0~thl62560uz1.js","/pitcher-town/_next/static/chunks/0k-3_5f83_o8a.js"],"default"]
-6:I[76765,["/pitcher-town/_next/static/chunks/0i0lqfana3y8v.js","/pitcher-town/_next/static/chunks/0jmshallnn713.js","/pitcher-town/_next/static/chunks/0~thl62560uz1.js"],"OutletBoundary"]
+2:I[45872,["/pitcher-town/_next/static/chunks/0ffw3qnf43.5..js","/pitcher-town/_next/static/chunks/0a807eyq9raye.js","/pitcher-town/_next/static/chunks/0l9x5wm.6aef..js"],"ClientPageRoot"]
+3:I[80981,["/pitcher-town/_next/static/chunks/0ffw3qnf43.5..js","/pitcher-town/_next/static/chunks/0a807eyq9raye.js","/pitcher-town/_next/static/chunks/0l9x5wm.6aef..js","/pitcher-town/_next/static/chunks/0iiyv84f-ggcn.js"],"default"]
+6:I[95288,["/pitcher-town/_next/static/chunks/0ffw3qnf43.5..js","/pitcher-town/_next/static/chunks/0a807eyq9raye.js","/pitcher-town/_next/static/chunks/0l9x5wm.6aef..js"],"OutletBoundary"]
 7:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/pitcher-town/_next/static/chunks/0k-3_5f83_o8a.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"n41sAFTFl0ryHFVUEzWEF"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/pitcher-town/_next/static/chunks/0iiyv84f-ggcn.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"JaWilXodVuwaFHFiQ8Ji0"}
 4:{}
 5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
 8:null
